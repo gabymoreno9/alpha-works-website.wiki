@@ -13,7 +13,7 @@ My work will be displayed in a timeline to showing the growth of my knowledge th
 * fs2- Navbar to help users navigate my personal page and return back to home page
 * fs3- A timeline displaying my work that will be linked to a live site and repository
 * fs4- A brief description of who I am
-* fs5- Contact section 
+* fs5- Contact section / footer
 
 //Directions on how to view my project
 
